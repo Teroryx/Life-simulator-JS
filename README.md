@@ -33,7 +33,7 @@ Le joueur évolue au fil du temps, gagne de l'argent, change de métier, investi
 ## ⚙️ Installation & Lancement
 
 ```bash
-git clone https://github.com/Teroryx/Life-simulator-JS
+git clone https://github.com/tonpseudo/Life-simulator-JS
 cd Life-simulator-JS
 node game.js
 ```
@@ -45,6 +45,14 @@ node game.js
 ## 📂 Sauvegarde
 
 La progression est sauvegardée dans un fichier `save.json` à la racine du projet.
+
+---
+
+## 🌐 Version Web
+
+Une version **web** du jeu est également disponible :
+
+👉 **Jouer en ligne :** [https://life-simulator-7kt.pages.dev/](https://life-simulator-7kt.pages.dev/)
 
 ---
 
