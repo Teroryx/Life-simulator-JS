@@ -34,5 +34,5 @@ Le joueur évolue au fil du temps, gagne de l'argent, change de métier, investi
 
 ```bash
 git clone https://github.com/Teroryx/Life-simulator-JS
-cd life-simulator
+cd Life-simulator-JS
 node game.js
