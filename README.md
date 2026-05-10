@@ -52,7 +52,7 @@ La progression est sauvegardée dans un fichier `save.json` à la racine du proj
 
 Une version **web** du jeu est également disponible :
 
-👉 **Jouer en ligne :** [https://life-simulator-7kt.pages.dev/](https://life-simulator-7kt.pages.dev/)
+👉 **Jouer en ligne :** [https://life-simulator-7kt.pages.dev/](https://wanderlust-bfy.pages.dev/)
 
 ---
 
