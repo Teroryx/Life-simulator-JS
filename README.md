@@ -33,8 +33,8 @@ Le joueur évolue au fil du temps, gagne de l'argent, change de métier, investi
 ## ⚙️ Installation & Lancement
 
 ```bash
-git clone https://github.com/wave3k/Life-simulator-JS
-cd Life-simulator-JS
+git clone https://github.com/wave3k/WanderLust
+cd WanderLust
 node game.js
 ```
 
