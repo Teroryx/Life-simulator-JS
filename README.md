@@ -1,6 +1,6 @@
-# 🎮 Life Simulator (CLI)
+# 🎮 WanderLust - Life Simulator (CLI)
 
-Life Simulator est un jeu de simulation de vie en **ligne de commande** développé en **Node.js**.
+WanderLust est un jeu de simulation de vie en **ligne de commande** développé en **Node.js**.
 Le joueur évolue au fil du temps, gagne de l'argent, change de métier, investit en bourse, achète des propriétés et débloque des succès.
 
 ---
@@ -33,7 +33,7 @@ Le joueur évolue au fil du temps, gagne de l'argent, change de métier, investi
 ## ⚙️ Installation & Lancement
 
 ```bash
-git clone https://github.com/tonpseudo/Life-simulator-JS
+git clone https://github.com/wave3k/Life-simulator-JS
 cd Life-simulator-JS
 node game.js
 ```
@@ -52,7 +52,7 @@ La progression est sauvegardée dans un fichier `save.json` à la racine du proj
 
 Une version **web** du jeu est également disponible :
 
-👉 **Jouer en ligne :** [https://life-simulator-7kt.pages.dev/](https://wanderlust-bfy.pages.dev/)
+👉 **Jouer en ligne :** [WanderLust](https://wanderlust-bfy.pages.dev/)
 
 ---
 
